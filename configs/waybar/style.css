@@ -1,0 +1,50 @@
+* {
+  border: none;
+  border-radius: 0;
+  font-family: monospace;
+  font-size: 14px;
+  min-height: 0;
+}
+
+window#waybar {
+  background: #000000;
+  color: #ffffff;
+}
+
+/* LEFT */
+#workspaces button {
+  padding: 0 6px;
+  color: #ffffff;
+}
+
+#workspaces button.active {
+  font-weight: bold;
+}
+
+#custom-window {
+  padding-left: 10px;
+  color: #ffffff;
+}
+
+/* CENTER */
+#clock {
+  color: #ffffff;
+}
+
+/* RIGHT */
+#tray,
+#pulseaudio,
+#backlight,
+#battery {
+  padding: 0 6px;
+  color: #ffffff;
+}
+
+/* BATTERY STATES ONLY COLORS */
+#battery.warning {
+  color: #bb5555; /* red */
+}
+
+#battery.charging {
+  color: #118844; /* green */
+}
